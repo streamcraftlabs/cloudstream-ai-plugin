@@ -1,0 +1,8 @@
+{
+  "name": "AIStream CloudStream",
+  "description": "Dedicated AI Cinema & AI Drama CloudStream extension repository for AI Movies, AI Series, AI Anime, and AI Short Dramas from Cinely, AIFLIX, and Hollywood.AI with Indonesian & English subtitles",
+  "manifestVersion": 1,
+  "pluginLists": [
+    "https://raw.githubusercontent.com/streamcraftlabs/cloudstream-ai-plugin/builds/plugins.json"
+  ]
+}

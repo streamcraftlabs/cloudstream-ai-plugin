@@ -2,11 +2,11 @@
 
 ![CloudStream](https://img.shields.io/badge/CloudStream-Extension-3B82F6?style=for-the-badge)
 ![AI Cinema](https://img.shields.io/badge/Content-AI%20Movies%20%26%20Dramas-8B5CF6?style=for-the-badge)
-![Subtitles](https://img.shields.io/badge/Subtitles-EN%20%26%20ID%20%2B%20Multi--Lang-10B981?style=for-the-badge)
+![Subtitles](https://img.shields.io/badge/Subtitles-Multi--Language%20%2B%20Auto--Translate-10B981?style=for-the-badge)
 [![GitHub Stars](https://img.shields.io/github/stars/streamcraftlabs/cloudstream-ai-plugin?style=for-the-badge&color=F59E0B)](https://github.com/streamcraftlabs/cloudstream-ai-plugin/stargazers)
 [![Issues & Requests](https://img.shields.io/badge/Issues%20%26-Requests-EC4899?style=for-the-badge)](https://github.com/streamcraftlabs/cloudstream-ai-plugin/issues/new/choose)
 
-Dedicated **AI Cinema & AI Drama** extension (**AIStream**) for **CloudStream** bringing free AI-generated **Movies**, **Series**, **Anime**, and **Short Dramas** from **Cinely**, **AIFLIX**, and **Hollywood.AI** with built-in **Indonesian & English** subtitles (plus multi-language tracks) — completely anonymous with **no account login required**.
+Dedicated **AI Cinema & AI Drama** extension (**AIStream**) for **CloudStream** bringing free AI-generated **Movies**, **Series**, **Anime**, and **Short Dramas** with built-in **multi-language subtitles** and **automatic on-device translation** — completely anonymous with **no account login required**.
 
 > **Other CloudStream Repositories:** **[TMDBStream](https://github.com/streamcraftlabs/cloudstream-plugin)** (`tmdbhub` — Full Global, Asian & Anime catalog up to 4K) · **[TMDBKids](https://github.com/streamcraftlabs/cloudstream-kids-plugin)** (`tmdbkids` — Family-friendly Kids & Family catalog) · **[TMDBIndo](https://github.com/streamcraftlabs/cloudstream-tmdbindo-plugin)** (`tmdbindo` — TMDB catalog with Indonesian subtitles) · **[IndoSub CloudStream](https://github.com/streamcraftlabs/indosub-cloudstream-plugin)** (`subindocs` — Standalone Indonesian subtitle extensions)
 
@@ -52,37 +52,18 @@ https://raw.githubusercontent.com/streamcraftlabs/cloudstream-ai-plugin/builds/r
 
 ---
 
-## Included Sources
-
-| Source | Content Types | Subtitles |
-|---|---|---|
-| **Cinely** | AI Films, AI Series, AI Short Dramas *(EN & ID, free-only filtered)* | Built-in WebVTT (17 languages including Indonesian & English) |
-| **AIFLIX** | Widescreen 16:9 AI Movies, AI Series, AI Anime | English + Indonesian *(native or on-device auto-translate)* |
-| **Hollywood.AI** | Widescreen 16:9 AI Short Films & Series | English + Indonesian *(native or on-device auto-translate)* |
-
----
-
 ## Key Features
 
-- **100% Free-Filtered Catalog:** Automatically filters out coin-locked titles and episodes on Cinely so every item in the catalog is playable right away.
-- **Widescreen 16:9 + Short Dramas Together:** Enjoy cinematic AI movies & anime from AIFLIX and Hollywood.AI alongside serialized AI dramas (English & Indonesian) from Cinely.
-- **Indonesian & English Subtitles Everywhere:** Uses native WebVTT subtitles on Cinely and anonymous caption extraction + optional on-device Indonesian auto-translation for AIFLIX & Hollywood.AI.
-- **Zero Login Required:** Plays completely anonymously without asking for any Google, YouTube, or third-party account credentials.
-- **Unified Search & Deduplication:** Searches across enabled sources with automatic duplicate removal across pages.
-
----
-
-## Optional Settings
-
-In **CloudStream → Settings → Extensions → AIStream CloudStream → AIStream (Settings icon)**, you can optionally configure:
-- **Enable / Disable Sources:** Toggle **Cinely**, **AIFLIX**, and **Hollywood.AI** individually.
-- **Auto-Translate Subtitles to Indonesian:** Enable or disable on-device English → Indonesian subtitle translation for AIFLIX & Hollywood.AI *(enabled by default)*.
-- **Cinely Catalog Preference:** Choose **All (EN + ID)**, **Indonesian Priority**, or **English Priority**.
+- **Curated Global AI Catalog:** Browse **Trending AI**, **AI Short Films**, **AI Short Dramas**, **AI Feature Movies (16:9)**, **AI Series (16:9)**, **AI Anime (16:9)**, **Curated AI Cinema (16:9)**, and **Curated AI Series (16:9)** in one unified catalog.
+- **100% Free-Filtered Playback:** Automatically filters out coin-locked episodes so every item in the catalog is playable right away.
+- **Automatic Multi-Language Subtitles:** Automatically reads your CloudStream **Settings → Subtitles** (*Auto-select language* & *Download languages*), serves native multi-language WebVTT tracks when available, and provides **on-device automatic subtitle translation** for your selected language whenever a native track is missing.
+- **Zero Login Required:** Plays completely anonymously without requiring any Google, YouTube, or third-party account login.
+- **Unified Search & Deduplication:** Searches across the entire AI catalog with automatic duplicate removal across pages.
 
 ---
 
 ## Troubleshooting & Community
 
+- **Subtitle Language Selection:** Configure your preferred language in **CloudStream → Settings → Subtitles → Auto select language** and **Download languages**. **AIStream** reads those preferences automatically and translates subtitles on-device into your chosen language whenever a native track is unavailable.
 - **Update Cache / SHA-256 Mismatch:** CloudStream caches extension manifests for ~15 minutes. If you see a `DigestException` right after a new release, wait ~15 minutes or go to Android **App Info → CloudStream → Force Stop → Clear Cache** and update again.
-- **AIFLIX / Hollywood.AI Playback:** Uses CloudStream's built-in extractor anonymously. Keep your CloudStream app updated to the latest release for best compatibility.
 - **Bug Reports & Requests:** Encountered a broken title or subtitle issue? Feel free to open an issue on the [Issues page](https://github.com/streamcraftlabs/cloudstream-ai-plugin/issues).

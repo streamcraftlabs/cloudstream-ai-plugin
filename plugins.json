@@ -1,0 +1,24 @@
+[
+  {
+    "iconUrl": "https://raw.githubusercontent.com/streamcraftlabs/cloudstream-ai-plugin/main/assets/icon.png",
+    "fileHash": "sha256-88221a844ee192ccfb44d4d374bffda4c66eb619b8bfb9bac96dfc99eb70418c",
+    "apiVersion": 1,
+    "repositoryUrl": "https://github.com/streamcraftlabs/cloudstream-ai-plugin",
+    "fileSize": 147204,
+    "status": 1,
+    "language": "en",
+    "authors": [
+      "streamcraftlabs"
+    ],
+    "tvTypes": [
+      "Movie",
+      "TvSeries",
+      "Anime"
+    ],
+    "version": 7,
+    "internalName": "AIStream",
+    "description": "Dedicated AI Cinema & AI Drama provider featuring free AI Films, AI Series, AI Anime, and AI Short Dramas with multi-language subtitles and automatic on-device subtitle translation",
+    "url": "https://github.com/streamcraftlabs/cloudstream-ai-plugin/releases/download/v7/AIStream.cs3",
+    "name": "AIStream"
+  }
+]
